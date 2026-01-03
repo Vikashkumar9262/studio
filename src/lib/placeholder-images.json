@@ -3,8 +3,8 @@
     {
       "id": "hero",
       "description": "A stylishly decorated living room with various photo frames on the wall.",
-      "imageUrl": "https://images.unsplash.com/photo-1696774275614-8af905e80d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHlsaXNoJTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3Njc0MTQ2MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "stylish living room"
+      "imageUrl": "https://storage.googleapis.com/stabl-public-media/khushboo-ad.png",
+      "imageHint": "khushboo studio professional photo frame services"
     },
     {
       "id": "pf001",

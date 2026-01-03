@@ -9,6 +9,9 @@ const Footer = () => {
           <p className="text-center md:text-left">
             &copy; {new Date().getFullYear()} Khushboo Frames. All rights reserved.
           </p>
+          <div className="text-center md:text-left">
+             <p>CONTACT: 9229556593 | ADDRESS: Khushboo Studio, ledua pul, Rajgir - Chhabilapur Rd, Rajgir, Bihar 803116</p>
+          </div>
           <div className="flex gap-4 mt-4 md:mt-0">
             <Link href="#" className="hover:opacity-80 transition-opacity">
               <Twitter className="h-5 w-5" />

@@ -24,10 +24,10 @@ export default function Home() {
         )}
         <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold drop-shadow-lg">
-            Frame Your Moments
+            KHUSHBOO STUDIO: PROFESSIONAL PHOTO FRAME SERVICES
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-2xl drop-shadow">
-            Discover our exclusive collection of handcrafted photo frames. Perfect for every memory.
+            Acrylic Frames and Various Frame Styles
           </p>
           <Button asChild className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90" size="lg">
             <Link href="#catalog">Shop Now</Link>
