@@ -24,7 +24,7 @@ export default function Home() {
         )}
         <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-end text-center p-4">
           <Button asChild className="mb-8 bg-accent text-accent-foreground hover:bg-accent/90" size="lg">
-            <Link href="#catalog">Shop Now</Link>
+            <Link href="#catalog">add photo</Link>
           </Button>
         </div>
       </section>
