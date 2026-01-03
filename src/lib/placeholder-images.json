@@ -53,6 +53,12 @@
       "description": "A deep-set shadow box frame.",
       "imageUrl": "https://images.unsplash.com/photo-1747655760627-c53acf6b9b8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaGFkb3clMjBib3h8ZW58MHx8fHwxNzY3NDE0NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "shadow box"
+    },
+    {
+      "id": "pf009",
+      "description": "A beautiful painting of seven white horses running at sunset, in an elegant frame.",
+      "imageUrl": "https://storage.googleapis.com/stabl-public-media/seven-horses.png",
+      "imageHint": "running horses"
     }
   ]
 }

@@ -17,6 +17,7 @@ const productDetails = [
   { name: 'Gallery Frame Set (3 pc)', price: 99.99, amazonUrl: '#', flipkartUrl: '#' },
   { name: 'Elegant Silver-Plated Frame', price: 69.99, amazonUrl: '#', flipkartUrl: '#' },
   { name: 'Deep Shadow Box Frame', price: 64.99, amazonUrl: '#', flipkartUrl: '#' },
+  { name: 'Seven Horses Sunset Frame', price: 89.99, amazonUrl: '#', flipkartUrl: '#' },
 ];
 
 export const products: Product[] = imageData.placeholderImages
