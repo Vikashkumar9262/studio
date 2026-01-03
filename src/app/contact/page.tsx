@@ -16,6 +16,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Phone } from "lucide-react";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
@@ -50,6 +51,10 @@ export default function ContactPage() {
         <CardHeader>
           <CardTitle className="text-3xl md:text-4xl font-bold font-headline text-primary text-center">Contact Us</CardTitle>
           <p className="text-muted-foreground text-center">Have a question or a special request? Drop us a line!</p>
+          <div className="flex items-center justify-center gap-2 pt-2 text-muted-foreground">
+            <Phone className="h-4 w-4" />
+            <a href="tel:9229556593" className="hover:text-primary">9229556593</a>
+          </div>
         </CardHeader>
         <CardContent>
           <Form {...form}>
