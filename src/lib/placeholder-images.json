@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stylishly decorated living room with various photo frames on the wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1696774275614-8af905e80d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHlsaXNoJTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3Njc0MTQ2MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stylish living room"
+    },
+    {
+      "id": "pf001",
+      "description": "A classic oak wood photo frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1741916540147-9be1d2b20d32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b29kJTIwZnJhbWV8ZW58MHx8fHwxNzY3NDE0NjMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wood frame"
+    },
+    {
+      "id": "pf002",
+      "description": "A modern, sleek black metal photo frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1627186132400-8bb13223c877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZXRhbCUyMGZyYW1lfGVufDB8fHx8MTc2NzQxNDYzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "metal frame"
+    },
+    {
+      "id": "pf003",
+      "description": "An ornate, vintage-style golden photo frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1729160010511-a996a95c0475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvcm5hdGUlMjBmcmFtZXxlbnwwfHx8fDE3Njc0MTQ2MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ornate frame"
+    },
+    {
+      "id": "pf004",
+      "description": "A minimalist white photo frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1707162794257-8126315e51db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3aGl0ZSUyMGZyYW1lfGVufDB8fHx8MTc2NzQxNDYzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white frame"
+    },
+    {
+      "id": "pf005",
+      "description": "A rustic, distressed wood photo frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1566368722916-c502e54f8dce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxydXN0aWMlMjBmcmFtZXxlbnwwfHx8fDE3Njc0MTQ2MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic frame"
+    },
+    {
+      "id": "pf006",
+      "description": "A set of three matching gallery frames.",
+      "imageUrl": "https://images.unsplash.com/photo-1721068685399-7cb0e96d2dd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnYWxsZXJ5JTIwZnJhbWVzfGVufDB8fHx8MTc2NzQxNDYzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gallery frames"
+    },
+    {
+      "id": "pf007",
+      "description": "A silver-plated elegant photo frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1765137138067-38429bc553e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjBmcmFtZXxlbnwwfHx8fDE3Njc0MTQ2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver frame"
+    },
+    {
+      "id": "pf008",
+      "description": "A deep-set shadow box frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1747655760627-c53acf6b9b8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaGFkb3clMjBib3h8ZW58MHx8fHwxNzY3NDE0NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shadow box"
+    }
+  ]
 }
