@@ -11,25 +11,19 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative w-full h-[50vh] md:h-[60vh] text-white overflow-hidden">
+      <section className="relative w-full h-[50vh] md:h-[75vh] text-white overflow-hidden">
         {heroImage && (
             <Image
                 src={heroImage.imageUrl}
-                alt="A stylishly decorated living room with various photo frames on the wall."
+                alt={heroImage.description}
                 fill
                 className="object-cover"
                 priority
                 data-ai-hint={heroImage.imageHint}
             />
         )}
-        <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold drop-shadow-lg">
-            KHUSHBOO STUDIO: PROFESSIONAL PHOTO FRAME SERVICES
-          </h1>
-          <p className="mt-4 text-lg md:text-xl max-w-2xl drop-shadow">
-            Acrylic Frames and Various Frame Styles
-          </p>
-          <Button asChild className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90" size="lg">
+        <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-end text-center p-4">
+          <Button asChild className="mb-8 bg-accent text-accent-foreground hover:bg-accent/90" size="lg">
             <Link href="#catalog">Shop Now</Link>
           </Button>
         </div>
