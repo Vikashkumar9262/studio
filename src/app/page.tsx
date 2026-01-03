@@ -55,10 +55,11 @@ export default function Home() {
           </h2>
           <div className="aspect-video max-w-4xl mx-auto">
             <iframe
-              src="https://drive.google.com/file/d/1DzQ2XQWj06FFLlLhBYS8uLtjAg2PEixv/preview"
+              src="https://www.youtube.com/embed/1DzQ2XQWj06FFLlLhBYS8uLtjAg2PEixv"
               className="w-full h-full rounded-lg shadow-xl"
-              allow="autoplay"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
+              title="Commercial Video"
             ></iframe>
           </div>
         </div>
