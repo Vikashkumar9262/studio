@@ -49,11 +49,11 @@ export default function ContactPage() {
     <div className="container mx-auto max-w-2xl px-4 py-12">
       <Card>
         <CardHeader>
-          <CardTitle className="text-3xl md:text-4xl font-bold font-headline text-primary text-center">Contact Us</CardTitle>
+          <CardTitle className="text-3xl md:text-4xl font-bold font-headline text-foreground text-center">Contact Us</CardTitle>
           <p className="text-muted-foreground text-center">Have a question or a special request? Drop us a line!</p>
           <div className="flex items-center justify-center gap-2 pt-2 text-muted-foreground">
             <Phone className="h-4 w-4" />
-            <a href="tel:9229556593" className="hover:text-primary">9229556593</a>
+            <a href="tel:9229556593" className="hover:text-accent">9229556593</a>
           </div>
         </CardHeader>
         <CardContent>

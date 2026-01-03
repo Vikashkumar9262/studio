@@ -11,7 +11,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative w-full h-[50vh] md:h-[75vh] text-white overflow-hidden">
+      <section className="relative w-full h-[60vh] md:h-[80vh] text-white">
         {heroImage && (
             <Image
                 src={heroImage.imageUrl}
@@ -22,8 +22,14 @@ export default function Home() {
                 data-ai-hint={heroImage.imageHint}
             />
         )}
-        <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-end text-center p-4">
-          <Button asChild className="mb-8 bg-accent text-accent-foreground hover:bg-accent/90" size="lg">
+        <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center p-4">
+          <h1 className="text-4xl md:text-6xl font-extrabold font-headline text-white drop-shadow-lg">
+            Frame Your Memories
+          </h1>
+          <p className="mt-4 text-lg md:text-xl max-w-2xl text-slate-200 drop-shadow-md">
+            Discover our exclusive collection of handcrafted frames, designed to make your cherished moments last a lifetime.
+          </p>
+          <Button asChild className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90" size="lg">
             <Link href="#catalog">Shop now</Link>
           </Button>
         </div>
@@ -31,7 +37,7 @@ export default function Home() {
 
       <section id="catalog" className="py-12 md:py-20">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-headline font-bold text-center text-primary mb-10">
+          <h2 className="text-3xl md:text-4xl font-headline font-bold text-center text-foreground mb-10">
             Our Collection
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
@@ -44,7 +50,7 @@ export default function Home() {
 
       <section className="py-12 md:py-20 bg-muted">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-headline font-bold text-center text-primary mb-10">
+          <h2 className="text-3xl md:text-4xl font-headline font-bold text-center text-foreground mb-10">
             Our Commercial
           </h2>
           <div className="aspect-video max-w-4xl mx-auto">

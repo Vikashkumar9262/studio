@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { ShoppingBag, Home, Mail } from 'lucide-react';
+import { ShoppingBag, Home, Mail, Frame } from 'lucide-react';
 import { useCart } from '@/hooks/use-cart';
 import { Button } from './ui/button';
 
@@ -12,14 +12,15 @@ const Header = () => {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
-          <h1 className="text-2xl font-bold font-headline text-primary">Khushboo Frames</h1>
+          <Frame className="h-7 w-7 text-accent" />
+          <h1 className="text-2xl font-bold font-headline text-foreground">Khushboo Frames</h1>
         </Link>
-        <nav className="hidden items-center gap-6 text-sm md:flex">
-          <Link href="/" className="flex items-center gap-1 transition-colors hover:text-primary">
+        <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
+          <Link href="/" className="flex items-center gap-1 transition-colors hover:text-accent">
             <Home className="h-4 w-4" />
             Home
           </Link>
-          <Link href="/contact" className="flex items-center gap-1 transition-colors hover:text-primary">
+          <Link href="/contact" className="flex items-center gap-1 transition-colors hover:text-accent">
             <Mail className="h-4 w-4" />
             Contact
           </Link>

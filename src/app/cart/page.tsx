@@ -15,7 +15,7 @@ export default function CartPage() {
     return (
       <div className="container mx-auto px-4 py-12 text-center">
         <ShoppingBag className="mx-auto h-24 w-24 text-muted-foreground" />
-        <h1 className="mt-4 text-3xl font-bold font-headline text-primary">Your Cart is Empty</h1>
+        <h1 className="mt-4 text-3xl font-bold font-headline text-foreground">Your Cart is Empty</h1>
         <p className="mt-2 text-muted-foreground">Looks like you haven't added anything to your cart yet.</p>
         <Button asChild className="mt-6 bg-accent text-accent-foreground hover:bg-accent/90">
           <Link href="/">Continue Shopping</Link>
@@ -29,7 +29,7 @@ export default function CartPage() {
 
   return (
     <div className="container mx-auto px-4 py-12">
-      <h1 className="text-3xl md:text-4xl font-bold font-headline text-primary mb-8">Your Shopping Cart</h1>
+      <h1 className="text-3xl md:text-4xl font-bold font-headline text-foreground mb-8">Your Shopping Cart</h1>
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <div className="lg:col-span-2 space-y-4">
           {cart.map((item) => (

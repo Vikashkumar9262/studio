@@ -26,7 +26,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
   };
 
   return (
-    <Card className="flex flex-col overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+    <Card className="group flex flex-col overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
       <CardHeader className="p-0">
         <div className="aspect-[6/7] relative w-full overflow-hidden">
           <Image
@@ -44,8 +44,8 @@ const ProductCard = ({ product }: ProductCardProps) => {
         <p className="text-sm text-muted-foreground">{product.description}</p>
       </CardContent>
       <CardFooter className="flex-col items-start p-4 pt-0">
-        <p className="text-xl font-bold text-primary mb-4">${product.price.toFixed(2)}</p>
-        <Button onClick={handleAddToCart} className="w-full bg-primary hover:bg-primary/90">
+        <p className="text-xl font-bold text-foreground mb-4">${product.price.toFixed(2)}</p>
+        <Button onClick={handleAddToCart} className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
           <ShoppingCart className="mr-2 h-4 w-4" />
           Add to Cart
         </Button>
