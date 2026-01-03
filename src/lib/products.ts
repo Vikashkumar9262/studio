@@ -35,4 +35,4 @@ export const products: Product[] = imageData.placeholderImages
     };
   });
 
-export const PlaceHolderImages = imageData.placeholderImages;
+export const PlaceHolderImages = imageData.placeholderImages.filter(p => p.id !== 'hero');

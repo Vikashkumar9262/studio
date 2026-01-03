@@ -1,27 +1,18 @@
-import Image from 'next/image';
 import Link from 'next/link';
 
 import { products } from '@/lib/products';
 import ProductCard from '@/components/ProductCard';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/products';
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero');
-
   return (
     <>
-      <section className="relative w-full h-[50vh] md:h-[60vh] text-white">
-        {heroImage && (
-             <Image
-                src={heroImage.imageUrl}
-                alt={heroImage.description}
-                fill
-                className="object-cover"
-                priority
-                data-ai-hint={heroImage.imageHint}
-            />
-        )}
+      <section className="relative w-full h-[50vh] md:h-[60vh] text-white overflow-hidden">
+        <iframe
+          src="https://drive.google.com/file/d/1DzQ2XQWj06FFLlLhBYS8uLtjAg2PEixv/preview"
+          className="absolute top-1/2 left-1/2 w-full h-full min-w-full min-h-full object-cover transform -translate-x-1/2 -translate-y-1/2"
+          allow="autoplay"
+        ></iframe>
         <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold drop-shadow-lg">
             KHUSHBOO STUDIO: PROFESSIONAL PHOTO FRAME SERVICES
