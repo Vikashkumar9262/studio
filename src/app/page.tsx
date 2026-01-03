@@ -1,18 +1,27 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 import { products } from '@/lib/products';
 import ProductCard from '@/components/ProductCard';
 import { Button } from '@/components/ui/button';
+import { placeholderImages } from '@/lib/placeholder-images.json';
 
 export default function Home() {
+  const heroImage = placeholderImages.find(img => img.id === 'hero');
+
   return (
     <>
       <section className="relative w-full h-[50vh] md:h-[60vh] text-white overflow-hidden">
-        <iframe
-          src="https://drive.google.com/file/d/1DzQ2XQWj06FFLlLhBYS8uLtjAg2PEixv/preview"
-          className="absolute top-1/2 left-1/2 w-full h-full min-w-full min-h-full object-cover transform -translate-x-1/2 -translate-y-1/2"
-          allow="autoplay"
-        ></iframe>
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                className="object-cover"
+                priority
+                data-ai-hint={heroImage.imageHint}
+            />
+        )}
         <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold drop-shadow-lg">
             KHUSHBOO STUDIO: PROFESSIONAL PHOTO FRAME SERVICES
@@ -35,6 +44,22 @@ export default function Home() {
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 md:py-20 bg-muted">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-headline font-bold text-center text-primary mb-10">
+            Our Commercial
+          </h2>
+          <div className="aspect-video max-w-4xl mx-auto">
+            <iframe
+              src="https://drive.google.com/file/d/1DzQ2XQWj06FFLlLhBYS8uLtjAg2PEixv/preview"
+              className="w-full h-full rounded-lg shadow-xl"
+              allow="autoplay"
+              allowFullScreen
+            ></iframe>
           </div>
         </div>
       </section>
