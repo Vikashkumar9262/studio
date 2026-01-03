@@ -15,7 +15,7 @@ export default function Home() {
         {heroImage && (
             <Image
                 src={heroImage.imageUrl}
-                alt={heroImage.description}
+                alt="A stylishly decorated living room with various photo frames on the wall."
                 fill
                 className="object-cover"
                 priority
